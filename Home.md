@@ -15,6 +15,7 @@
 >     var txt = '';
 >     var xmlDoc = xml.responseXML;
 >     var x = xmlDoc.documentElement.childNodes;
+>
 >     for (i = 0; i < x.length ;i++) {
 >         var y = x[i].childNodes
 >         for (j = 0; j < y.length ;j++) {
@@ -41,7 +42,7 @@
 >     newNode.appendChild(subElement1);//добавяне на под елемент
 >     newNode.appendChild(subElement2);
 >     newNode.appendChild(subElement3);
-
+>
 >     var x = xmlDoc.documentElement;
 >     var y = xmlDoc.getElementsByTagName("estate");
 >     x.insertBefore(newNode, y[3]);//добавяне на елемент преди друг
