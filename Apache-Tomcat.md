@@ -12,4 +12,11 @@ https://tomcat.apache.org/download-90.cgi
 След завършване на инсталацията, tomcat може да бъде намерена в “C:\Program Files\Apache Software Foundation\Tomcat 8.5”.
 Ако отворите услугите на Windows (Services), ще намерите нова услуга, наречена Apache Tomcat X.x TomcatX, можете да променете типа на стартиране на Автоматично, за да се стартира с пускането на Windows
 
-4. 
+# IntelliJ IDEA – Run/debug Уеб приложения с Tomcat
+
+1. От File –>> Settings –>> Type Plugin –>> изберете Tomcat and TomEE Integration. за да инсталирата добавката за Tomcat
+2. От Run –>> Edit Configurations…  
+- Натиснете иконата + и изберете Tomcat Server –>> Local
+- Кликнете върху раздела „Deployment“ и иконата +, за да изберете версия за отстраняване на грешки: "spring-mvc-file-upload:war exploded"
+Кликнете върху раздела „Server“ изберрете услугата Tomcat и действие при "Update" изберете "Update classes and resources"
+Панела Application Server трябва да съдържа инстанцията на Tomcat
