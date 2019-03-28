@@ -10,5 +10,59 @@
 - директорията WEB-INF/classes/ съдържа всички клас файлове на JAVA
 - директорията /WEB-INF/lib/ съдържа JAR файлове използвани в приложението
 
-4. В src/main създаваме папка java в която ще поставяме Servlet класовете и я маркираме като 'Sources root'
+4. В src/main създаваме папка java в която ще поставяме Servlet класовете и я маркираме като 'Sources Root'
+
+Създайте клас HomeServlet всички Servlet трябва да наследяват класа HttpServlet предоставящ функционалността за създаване на сървърни приложения
+
+Имплементирайки метода 
+> public void doGet(HttpServletRequest httpServletRequest, HttpServletResponse httpServletResponse) throws IOException {
+> httpServletResponse.getWriter().print("Hello from servlet");
+> } 
+Създаваме обработка на Get заявка към съответния Servlet 
+
+5. Конфигуриране на Maven за работа със Servlet в pom.xml
+трябва да се добавят свързаните библиотеки и пътя до Tomcat контеинера
+
+` <dependencies>`
+     `<dependency>`
+        `<groupid>junit</groupId>`
+        `<artifactid>junit</artifactId>`
+        `<version>3.8.1</version>`
+        `<scope>test</scope>`
+    `</dependency>`
+    `<dependency>`
+        `<groupid>javax</groupId>`
+        `<artifactid>javaee-api</artifactId>`
+        `<version>6.0</version>`
+        `<scope>provided</scope>`
+    `</dependency>`
+ `</dependencies>`
+   
+` <build>`
+    `<finalname>"името на проекта"</finalName>`
+    `<plugins>`
+        `<plugin>`
+           `<groupid>org.apache.tomcat.maven</groupId>`
+            `<artifactid>tomcat7-maven-plugin</artifactId>`
+            `<version>2.2</version>`
+            `<configuration>`
+                `<port>8080</port>`
+                `<path>/</path>`
+             `</configuration>`
+        `</plugin>`
+        `<plugin>`
+           `<groupid>org.apache.maven.plugins</groupId>`
+            `<artifactid>maven-compiler-plugin</artifactId>`
+            `<configuration>`
+                `<source>1.8</source>`
+                `<target>1.8</target>`
+            `</configuration>`
+        `</plugin>`
+     `</plugins>`
+`</build>`
+
+6. Преди стартираме проекта трябва да добавим нова конфигурация
+Run -> Edit Configuration
+избираме Maven и добавяме нова конфигурация с име Tomcat и команда 'tomcat7:run'
+Като допълнително действие трябва да почистим файловете създадени в предишното стартиране на проекта с команда ' clean'
 
