@@ -87,3 +87,10 @@ Run -> Edit Configuration
 
 8. В index.jsp ще добавим линк до HomeServlet
 <a href="servlet">Click here to see servlet</a>
+
+### Задача
+Съставете калкулатор за пресмятане на "Индексът на телесната маса"
+
+1. Създаите Servlet които да заменя метода protected void doPost(HttpServletRequest request, HttpServletResponse response) 
+2. От request с getParameter("height") се прочитат подадените данни от клиента който са във формат ключ и стоиност (името на полето за въвеждане и стоиноста му)
+3. Резултата да се запише като одговора от Servlet
