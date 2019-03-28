@@ -86,7 +86,7 @@ Run -> Edit Configuration
 </servlet-mapping>
 
 8. В index.jsp ще добавим линк до HomeServlet
-<a href="servlet">Click here to see servlet</a>
+`<a href="servlet">Click here to see servlet</a>`
 
 ### Задача
 Съставете калкулатор за пресмятане на "Индексът на телесната маса"
