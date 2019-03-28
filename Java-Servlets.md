@@ -75,15 +75,15 @@ Run -> Edit Configuration
 Като допълнително действие трябва да почистим файловете създадени в предишното стартиране на проекта с команда ' clean'
 
 7. Достъпване на Servlet трябва да добавим в WEB_INF/web.xml описанието на HomeServlet 
-<servlet>
-    <servlet-name>HomeServlet </servlet-name>
-    <servlet-class>com.tuvarna.it.HomeServlet</servlet-class>
-</servlet>
+`<servlet>`
+    `<servlet-name>HomeServlet </servlet-name>`
+    `<servlet-class>com.tuvarna.it.HomeServlet</servlet-class>`
+`</servlet>`
  
-<servlet-mapping>
-    <servlet-name>HomeServlet</servlet-name>
-    <url-pattern>/servlet</url-pattern>
-</servlet-mapping>
+`<servlet-mapping>`
+    `<servlet-name>HomeServlet</servlet-name>`
+    `<url-pattern>/servlet</url-pattern>`
+`</servlet-mapping>`
 
 8. В index.jsp ще добавим линк до HomeServlet
 `<a href="servlet">Click here to see servlet</a>`
