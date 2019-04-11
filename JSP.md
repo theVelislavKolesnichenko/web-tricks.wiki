@@ -36,19 +36,29 @@ JSP тагове
 Деклариране на JSP в web.xml файла:
 
 `<servlet>`
+
     `<servlet-name>Test</servlet-name>`
+
     `<jsp-file>/WEB-INF/test.jsp</jsp-file>`
+
 `</servlet>`
 
 Добавяне на променлива в JSP конфигурация
+
 `<servlet>`
+
     `<servlet-name>Test</servlet-name>`
+
     `<jsp-file>/WEB-INF/test.jsp</jsp-file>`
 
     `<init-param>`
+
         `<param-name>test</param-name>`
+
         `<param-value>Test Value</param-value>`
+
     `</init-param>`
+
 `</servlet>`
 
 
