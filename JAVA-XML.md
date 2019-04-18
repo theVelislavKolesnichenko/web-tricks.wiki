@@ -113,10 +113,15 @@ PUBLIC_MEMBER - Всяка публична двойка getter / setter и вс
 # Задача 1
 
 Създаите JavaBeans класове описващи имот и колекция от имоти. Прочетете данните за имоти от XML файл и ги покажете в JSP страницата. Изпратете обекта към страницата през заявката request.setAttribute("име на обекта", променлива с данни); 
+
 а) Създаите servlet и jsp за визуализиране на всички имоти
+
 б) Създаите servlet и jsp за търсене на имот
-           // Препращане към JSP страницата, за показване на данните
-           `forward("page.jsp", request, response); `
+           
+// Препращане към JSP страницата, за показване на данните
+           
+`forward("page.jsp", request, response); `
+
 #Задача 2
 
 Допълнете задача 3 от https://github.com/theVelislavKolesnichenko/web-tricks/wiki/JSP
